@@ -18,11 +18,17 @@ Reported measurements and calculator outputs are identified in the respective ca
 
 The supplied source material did not include raw waveform data files, complete simulation or testbench decks, the gpdk045 PDK, technology files, extraction models, Cadence design databases, or GDSII data.
 
-The repository includes selected visual evidence from the documented multiplexer PEX exercise, including the `av_extracted` view and post-layout transient waveform. These screenshots support the description of the extraction and simulation workflow but do not replace the underlying extracted database, simulation setup, or machine-readable waveform data.
+The repository includes selected screenshots from the individually performed multiplexer PEX exercise, including the `av_extracted` view and post-layout transient waveform. These screenshots document the extraction and simulation workflow but do not replace the underlying extracted database, extraction setup, or machine-readable waveform data.
 
-The available physical-design evidence consists of the documented multiplexer layout and PVS verification results. A separate, individually performed Quantus RC extraction and post-layout transient comparison for the AOI multiplexer is also documented in the root README. However, because the underlying extraction database, extraction setup, and simulation data were not supplied, these results cannot be independently reproduced from the repository alone.
+The available physical-design evidence includes the documented multiplexer layout and PVS verification results. A separate, individually performed Quantus RC extraction and post-layout transient comparison for the AOI multiplexer is documented in the root README. Since the extracted database, extraction setup, and raw waveform data are not included, the PEX comparison cannot be independently reproduced from this repository alone.
 
-Multiplexer layout dimensions and complete physical sign-off remain undocumented. For the PRBS-4 generator, physical implementation, parasitic extraction, post-layout verification, and hold-time characterization are not reported. Full process-voltage-temperature (PVT) characterization and exhaustive corner coverage are not established for either design.
+Multiplexer layout dimensions and cell area are not reported, and complete physical sign-off is not established. For the PRBS-4 generator, physical implementation, parasitic extraction, post-layout verification, and hold-time characterization are not reported. Full process-voltage-temperature (PVT) characterization and exhaustive corner coverage are not established for either design.
+
+### Figure provenance and redistribution
+
+The source reports contain figures with embedded academic identifiers and, in some physical-verification windows, local filesystem paths. The original report figures are not redistributed as-is. The repository uses reconstructed explanatory SVGs, a frequency-sweep plot based on reported values, and selected EDA screenshots documenting the individual PEX exercise.
+
+Before keeping EDA screenshots public, contributor permissions and applicable reuse rights should be checked. Screenshots should also be reviewed for academic identifiers, local paths, and other potentially sensitive information. Reconstructed illustrations with uncertain provenance should not be redistributed unless their origin and applicable reuse rights can be established.
 
 ### Figure provenance and redistribution
 
