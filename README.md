@@ -86,7 +86,7 @@ The original multiplexer and PRBS-4 designs, together with their baseline EDA me
 
 ### Extracted Layout View
 
-![AOI multiplexer av_extracted view](assets/images/av-extracted.png)
+![AOI multiplexer av_extracted view](assets/images/av_extracted.png)
 
 *Quantus RC-extracted cell view generated from the AOI multiplexer layout.*
 
