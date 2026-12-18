@@ -1,0 +1,15 @@
+period_ps,frequency_ghz,sweep,isolated_high_peak_v,observation
+80,12.500,coarse,,degraded waveform
+100,10.000,coarse,,degraded waveform
+120,8.333,coarse,,degraded waveform
+150,6.667,coarse,,degraded waveform
+200,5.000,coarse,,degraded waveform
+220,4.545,fine,,irregular excursions including above 0.5 V
+230,4.348,fine,,missed isolated highs below 0.5 V
+250,4.000,fine,,missed isolated highs below 0.5 V
+300,3.333,coarse and fine,~0.85,reported functional limit
+320,3.125,fine,,rounded highs with no numerical marker
+340,2.941,fine,~0.95,reported full-swing limit
+360,2.778,fine,,no numerical peak marker
+500,2.000,coarse,,no numerical peak marker
+1000,1.000,coarse,,no numerical peak marker
