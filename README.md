@@ -49,6 +49,26 @@ python scripts/prbs_reference.py --seed 0000
 python scripts/verify_prbs.py
 ```
 
+
+### Post-Layout Parasitic Extraction (PEX)
+
+Performed RC parasitic extraction on the AOI 2-to-1 MUX layout using Cadence Quantus (QRC/PVS), generating the `av_extracted` cell view. Reused the pre-layout transient testbench to evaluate post-layout behavior in Cadence ADE Explorer.
+
+**Pre-layout vs. Post-layout Results**
+
+| Metric | Pre-layout | Post-layout | Change |
+|---|---:|---:|---:|
+| Average propagation delay | 20.20 ps | 30.96 ps | +53.27% |
+| Dynamic power | 858.7 nW | 1.261 µW | +46.85% |
+
+**Key Observations**
+- Extracted parasitic resistance and capacitance increase the effective RC delay.
+- Post-layout simulation reveals the impact of physical interconnect parasitics on circuit performance.
+- The extracted view enables a more realistic evaluation than schematic-level simulation.
+
+**Individual Contribution:** Performed Quantus RC extraction, generated the `av_extracted` view, and conducted post-layout transient simulation.
+
+
 The model advances the documented register recurrence and checks every seed. Circuit measurements remain dependent on the reported EDA runs, PDK and testbenches. The repository documents the available evidence and provides schematic illustrations and a supplementary functional model.
 
 ## Attribution
