@@ -70,6 +70,8 @@ The annotated Layout XL view reads inverter first, then compound-gate columns S,
 | DRC | 562 rule checks, 0 violations |
 | LVS | MATCH, empty ERC results, clean device/net extraction |
 
-The LVS extraction result supports a device and connectivity comparison. The supplied evidence leaves layout dimensions, cell area, parasitic RC extraction and post-layout timing or power unverified. Remeasuring selected data paths with consistent 50% crossings, then evaluating load and corner sensitivity on a parasitic-extracted view, would quantify the physical implementation's performance.
+The LVS extraction result supports a device and connectivity comparison. Layout dimensions and cell area are not reported.
 
-[Measurement methodology](../../docs/measurement-methodology.md) · [Evidence limitations](../../docs/limitations.md)
+A separate, individually performed Quantus RC extraction and post-layout transient simulation of the AOI multiplexer is documented in the [root README](../../README.md). The underlying extracted database, extraction setup, and raw waveform data are not included, so the PEX comparison cannot be independently reproduced from this repository.
+
+The available evidence does not establish complete PVT coverage or production-level physical sign-off.
