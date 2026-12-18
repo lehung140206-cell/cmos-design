@@ -5,7 +5,7 @@ This repository documents two 45 nm CMOS case studies: a ten-transistor combinat
 | Case study | Architecture | Key results reported in the case-study reports |
 | --- | --- | --- |
 | [CMOS 2-to-1 multiplexer](projects/cmos-multiplexer/README.md) | Static CMOS compound gate with a restoring inverting output | 20.50 ps mean reported propagation delay · 635.6 nW average supply power · 13.03 aJ PDP · PVS DRC: 0 violations across 562 checks · LVS MATCH |
-| [PRBS-4 generator](projects/prbs-generator/README.md) | Four positive-edge transmission-gate DFFs with XOR feedback from Q2 and Q3 | 15-bit sequence at 500 MHz · 2.94 GHz at the reported isolated-high criterion of at least 0.90 V · approximately 3.33 GHz reported functional point · 4.80 GHz nominal timing estimate |
+| [PRBS-4 generator](projects/prbs-generator/README.md) | Four positive-edge transmission-gate DFFs with XOR feedback from Q2 and Q3 | 15-bit sequence at 500 MHz · 2.94 GHz at the reported isolated-high criterion (≥0.90 V) · approximately 3.33 GHz reported functional point · 4.80 GHz nominal timing estimate
 
 ## Design objectives
 
@@ -13,7 +13,7 @@ For the multiplexer, the objective was to verify selected-data polarity and nomi
 
 For the PRBS-4 generator, the objective was to verify the expected sequence at its nominal clock rate, characterize the feedback timing budget, and use a clock-period sweep to assess loaded output behavior at higher operating rates.
 
-**Technology and tools:** gpdk045, 1 V nominal supply, Cadence Virtuoso, ADE, ADE Explorer, Spectre, Layout XL, Cadence PVS (DRC/LVS), and Cadence Quantus (RC parasitic extraction). ADE Explorer and Spectre were used for the documented post-layout transient simulation.
+**Technology and tools:** gpdk045, 1 V nominal supply, Cadence Virtuoso, ADE/ADE Explorer, Spectre, Layout XL, Cadence PVS (DRC/LVS), and Cadence Quantus (RC parasitic extraction). ADE Explorer and Spectre were used for the documented MUX post-layout transient simulation; ADE/Spectre was also used for PRBS-4 transient characterization.
 
 ## Design illustrations
 
@@ -111,7 +111,7 @@ The reported analog and physical-design measurements should be interpreted as re
 
 The documented PEX comparison represents the reported extraction and simulation setup. It should not be interpreted as complete process-voltage-temperature (PVT) characterization, exhaustive corner coverage, or production-level physical sign-off.
 
-The PRBS-4 generator is documented at the schematic simulation and timing-characterization level. No physical layout, parasitic extraction, or post-layout verification results are claimed for that design.
+The PRBS-4 sweep's reported 2.94 GHz point uses an isolated-high criterion of at least 0.90 V. This criterion should not be interpreted as a general guarantee of rail-to-rail operation.
 
 ## Attribution
 
