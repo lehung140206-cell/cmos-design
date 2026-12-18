@@ -83,3 +83,15 @@ This portfolio documents the available reports, reconstructed circuit illustrati
 The original multiplexer and PRBS-4 designs, together with their baseline EDA measurements, originate from collaborative academic engineering work. Contributions to the original circuit-design, layout, and PRBS activities are attributed collectively to the original teams; this repository does not reassign those tasks to individual contributors.
 
 **Individual contribution — AOI multiplexer PEX:** I independently performed the Quantus RC extraction, generated the `av_extracted` cell view, reused the pre-layout transient testbench in ADE Explorer, and conducted the corresponding post-layout transient simulation. The PEX comparison and its measurements are documented in the section above.
+
+### Extracted Layout View
+
+![AOI multiplexer av_extracted view](assets/images/av-extracted.png)
+
+*Quantus RC-extracted cell view generated from the AOI multiplexer layout.*
+
+### Post-Layout Transient Simulation
+
+![AOI multiplexer post-layout transient waveform](assets/images/post-layout-waveform.png)
+
+*Post-layout transient simulation performed using the extracted view in Cadence ADE Explorer.*
